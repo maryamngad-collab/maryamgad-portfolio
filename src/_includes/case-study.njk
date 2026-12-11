@@ -15,9 +15,9 @@ layout: base.njk
     </dl>
   </header>
   {% if draft %}<p class="draft-note">Draft: this case study is still being written.</p>{% endif %}
-  <div class="prose">
+  {% if visual %}<div class="visual-story">{{ content | safe }}</div>{% else %}<div class="prose">
     {{ content | safe }}
-  </div>
+  </div>{% endif %}
   {% set next = collections.work | getNextCollectionItem(page) or collections.work[0] %}
   <a class="next" href="{{ next.url }}"><span>Next case study</span> {{ next.data.title }} <span aria-hidden="true">→</span></a>
 </article>

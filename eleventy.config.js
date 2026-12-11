@@ -4,7 +4,7 @@ export default function (eleventyConfig) {
 
   // Case studies: every Markdown file in src/work, sorted by `order`.
   eleventyConfig.addCollection("work", (api) =>
-    api.getFilteredByGlob("src/work/*.md").sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
+    api.getFilteredByGlob("src/work/*.{md,njk}").sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
   );
 
   return {
