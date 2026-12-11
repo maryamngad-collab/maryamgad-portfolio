@@ -11,12 +11,9 @@ order: 1
 visual: true
 draft: true
 ---
-<figure class="band band-hero">
-  <div class="hero-stage">
-    {% include "mock/browser-l2.njk" %}
-    {% include "mock/phone-dashlet.njk" %}
-  </div>
-  <figcaption>Workspace dashboard on desktop and mobile. Rebuilt with made-up data.</figcaption>
+<figure class="band band-light band-cover">
+  <img src="/assets/continuum/cover.webp" alt="Continuum on desktop, laptop and phone: the workspace dashboard, the sign-up screen and the welcome page" width="3159" height="2235">
+  <figcaption>The platform across devices. Client names replaced.</figcaption>
 </figure>
 
 <section class="split">
@@ -45,40 +42,27 @@ draft: true
   </figure>
 </section>
 
+<section class="split reverse">
+  <figure class="split-visual"><img class="shot" src="/assets/continuum/landing.webp" alt="Continuum welcome page with a ruby-to-aqua gradient and a light, rounded wordmark" width="1280" height="800"></figure>
+  <div class="split-text">
+    <h2>A look of its own</h2>
+    <p>I set Continuum's visual and brand identity: the ruby, purple and aqua palette, the rounded wordmark and the calm, open screens.</p>
+  </div>
+</section>
+
 <figure class="band band-light">
   <h2 class="band-title">A design language that grew with the platform</h2>
-  <div class="ds" aria-hidden="true">
-    <div class="ds-card">
-      <p class="ds-label">Colour</p>
-      <div class="swatches"><i style="background:#3A4CC9"></i><i style="background:#1E2A78"></i><i style="background:#E4553B"></i><i style="background:#F3B33D"></i><i style="background:#2E9E6A"></i><i style="background:#F4F5F9; border:1px solid #DADDE8"></i></div>
-    </div>
-    <div class="ds-card">
-      <p class="ds-label">Type</p>
-      <p class="t1">Heading</p><p class="t2">Subheading</p><p class="t3">Body text for forms and tables</p>
-    </div>
-    <div class="ds-card">
-      <p class="ds-label">Controls</p>
-      <div class="ctrl-row"><span class="c-btn">Primary</span><span class="c-btn sec">Secondary</span></div>
-      <div class="c-input">Search cases</div>
-      <div class="ctrl-row"><span class="c-toggle on"></span><span class="c-check on"></span><span class="c-check"></span><span class="c-radio on"></span></div>
-    </div>
-    <div class="ds-card">
-      <p class="ds-label">Icons</p>
-      <div class="icons">
-        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
-        <svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg>
-        <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
-      </div>
-    </div>
+  <div class="sheet-pair">
+    <img class="shot" src="/assets/continuum/colour.webp" alt="Continuum colour sheet: ruby, purple and aqua ramps from dark to light, with hex values" width="1280" height="801">
+    <img class="shot" src="/assets/continuum/icons.webp" alt="Iconography sheet for the PV Lite module, with each icon's name, size, colour and hex value" width="1280" height="801">
   </div>
-  <figcaption>Built with the front-end developers: grid, type, colour, controls and icons. It cut UI build time from weeks to days. Rebuilt for this page.</figcaption>
+  <figcaption>Built with the front-end developers: grid, type, colour, controls and icons. It cut UI build time from weeks to days. These are the original sheets.</figcaption>
 </figure>
 
 <section class="levels">
   <h2>Analytics at three levels</h2>
-  <p class="levels-intro">I led the first release and co-designed the second. Each level answers a different question.</p>
+  <p class="levels-intro">I led the first release and co-designed the second. Each level answers a different question. Below: the module level as built, then all three levels in outline.</p>
+  <img class="shot shot-wide" src="/assets/continuum/dashboard.webp" alt="PV Lite module dashboard with user counts and a products performance chart over time" width="1280" height="800">
   <div class="level-grid">
     <figure>
       <div class="mini" aria-hidden="true"><div class="mini-row"><div class="dashlet"><p>Workspaces</p><strong>4</strong></div><div class="dashlet"><p>Users</p><strong>62</strong></div></div><div class="dashlet"><p>Activity</p><div class="bars"><i style="height:50%"></i><i style="height:65%"></i><i style="height:45%"></i><i style="height:80%"></i><i style="height:70%"></i><i style="height:90%"></i></div></div></div>
@@ -96,11 +80,10 @@ draft: true
 </section>
 
 <section class="split reverse">
-  <figure class="split-visual phones">
-    <div class="phone small" aria-hidden="true"><div class="phone-notch"></div><div class="phone-screen cal"><p class="ph-title">My calendars</p><div class="cal-grid tiny">{% for i in range(28) %}<i{% if i == 9 or i == 17 %} class="ev"{% endif %}></i>{% endfor %}</div><div class="tiny-ctrls"><span></span><span></span><span></span></div></div></div>
-    <span class="arrow-big" aria-hidden="true">→</span>
-    <div class="phone small" aria-hidden="true"><div class="phone-notch"></div><div class="phone-screen cal"><p class="ph-title">My calendars</p><div class="cal-grid">{% for i in range(28) %}<i{% if i == 9 or i == 17 %} class="ev"{% endif %}></i>{% endfor %}</div><div class="thumb-ctrls"><span>Day</span><span class="on">Week</span><span>+ Event</span></div></div></div>
-    <figcaption>Calendar, mobile first. A quick test showed the controls were too small, so I redesigned them for thumbs.</figcaption>
+  <figure class="split-visual cal-pair">
+    <img class="shot" src="/assets/continuum/cal-desktop.webp" alt="Continuum calendar, month view on desktop, with my calendars and workspace calendars in a side panel" width="1280" height="800">
+    <img class="shot cal-phone" src="/assets/continuum/cal-mobile.webp" alt="The same calendar on a phone, with large Day, Week and Month controls" width="375" height="711">
+    <figcaption>Calendar on desktop and mobile. A quick test showed the first mobile controls were too small, so I redesigned them for thumbs.</figcaption>
   </figure>
   <div class="split-text">
     <h2>Prototype, test, change</h2>
@@ -113,8 +96,3 @@ draft: true
   <div><strong>Weeks → days</strong><span>UI build time with the design language</span></div>
   <div><strong>5 clients</strong><span>won by the platform, which my work supported indirectly</span></div>
 </section>
-
-<figure class="band band-slot">
-  <div class="slot">Your original Continuum screens go here</div>
-  <figcaption>[DRAFT: swap in your real screens, with any client names replaced by made-up ones.]</figcaption>
-</figure>
