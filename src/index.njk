@@ -1,0 +1,44 @@
+---
+layout: base.njk
+---
+<section class="wrap hero">
+  <div class="hero-text">
+    <p lang="ar" class="arabic hello">{{ site.nameArabic }}</p>
+    <h1>I help new ventures land by truly understanding their customers.</h1>
+    <p class="lede">Venture validation, UX research and fast prototypes. I get to the heart of the business need and the customer's pain, so teams put their best foot forward. 10+ years across product design, research, design strategy and venture validation.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#work">See the work</a>
+      <a class="btn btn-ghost" href="/contact/">Get in touch</a>
+    </div>
+  </div>
+  <div class="portrait">
+    <div class="arch" aria-hidden="true"></div>
+    <div class="arch-line" aria-hidden="true"></div>
+    <img src="/assets/maryam-cutout.webp" alt="Maryam Gad, smiling, wearing a patterned headscarf" width="600" height="1004">
+    {% set starClass = "star-big" %}{% include "star.njk" %}
+    {% set starClass = "star-small" %}{% include "star.njk" %}
+    <span class="dot" aria-hidden="true"></span>
+  </div>
+</section>
+
+<section class="wrap route" aria-labelledby="route-h">
+  <h2 id="route-h" class="label">Research in</h2>
+  <ol>
+    {% for place in site.researchIn %}<li>{{ place }}</li>{% endfor %}
+  </ol>
+</section>
+
+<section class="wrap work" id="work" aria-labelledby="work-h">
+  <h2 id="work-h" class="label">Selected work</h2>
+  <ul class="work-list">
+    {% for item in collections.work %}
+    <li>
+      <a class="row" href="{{ item.url }}">
+        <span class="row-title">{{ item.data.title }}</span>
+        <span class="row-meta">{{ item.data.kicker }}</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

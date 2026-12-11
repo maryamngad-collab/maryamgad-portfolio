@@ -1,0 +1,23 @@
+---
+layout: base.njk
+---
+<article class="wrap case">
+  <p class="eyebrow"><a href="/#work">← All work</a></p>
+  <header class="case-head">
+    <p class="kicker">{{ kicker }}</p>
+    <h1>{{ title }}</h1>
+    <p class="lede">{{ summary }}</p>
+    <dl class="facts">
+      {% if role %}<div><dt>My role</dt><dd>{{ role }}</dd></div>{% endif %}
+      {% if when %}<div><dt>When</dt><dd>{{ when }}</dd></div>{% endif %}
+      {% if context %}<div><dt>Context</dt><dd>{{ context }}</dd></div>{% endif %}
+      {% if skills %}<div><dt>Skills</dt><dd>{{ skills | join(", ") }}</dd></div>{% endif %}
+    </dl>
+  </header>
+  {% if draft %}<p class="draft-note">Draft: this case study is still being written.</p>{% endif %}
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+  {% set next = collections.work | getNextCollectionItem(page) or collections.work[0] %}
+  <a class="next" href="{{ next.url }}"><span>Next case study</span> {{ next.data.title }} <span aria-hidden="true">→</span></a>
+</article>
