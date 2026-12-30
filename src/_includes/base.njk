@@ -19,10 +19,10 @@
   <a class="logo" href="/" aria-label="Maryam Gad, home">MG</a>
   <nav aria-label="Main">
     <ul>
-      <li><a href="/#work" {% if page.url.startsWith('/work/') %}aria-current="page"{% endif %}>Work</a></li>
+      <li><a href="/#work" {% if (page.url or "").startsWith('/work/') %}aria-current="page"{% endif %}>Work</a></li>
       <li><a href="/about/" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a></li>
       <li><a href="/contact/" {% if page.url == '/contact/' %}aria-current="page"{% endif %}>Contact</a></li>
-      <li><a class="accent" href="{{ site.cv }}">CV</a></li>
+      {% if site.cv %}<li><a class="accent" href="{{ site.cv }}">CV</a></li>{% endif %}
     </ul>
   </nav>
 </header>

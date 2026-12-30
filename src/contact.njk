@@ -8,9 +8,9 @@ permalink: /contact/
   <div class="prose">
     <p>Building something new, or trying to work out if you should? I'd love to hear about it.</p>
     <ul class="contact-list">
-      <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-      <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
-      <li><a href="{{ site.cv }}">Download my CV (PDF)</a></li>
+      {% if site.email %}<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
+      <li><a href="{{ site.linkedin }}">Message me on LinkedIn</a></li>
+      {% if site.cv %}<li><a href="{{ site.cv }}">Download my CV (PDF)</a></li>{% endif %}
     </ul>
   </div>
 </div>

@@ -19,9 +19,5 @@ Most of my recent work has been building and validating new ventures: talking to
 - **Arabic and Middle East fluency.** I'm a native Arabic speaker with Middle East cultural fluency.
 - **From zero to one.** I've been the first designer on new platforms, setting up their structure, design language and design system.
 
-## Now
-
-[DRAFT: a short line on what you're doing now and what you're looking for. To agree with you.]
-
 </div>
 </div>

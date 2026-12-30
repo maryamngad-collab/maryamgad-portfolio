@@ -23,6 +23,7 @@ a:hover { color: var(--accent-hover); }
 .skip { position: absolute; left: 1rem; top: -4rem; background: var(--accent); color: var(--bg); padding: .75rem 1rem; z-index: 10; border-radius: 8px; }
 .skip:focus { top: 1rem; }
 .wrap { max-width: var(--max); margin: 0 auto; padding-inline: 2rem; position: relative; }
+html, body { overflow-x: clip; }
 .lattice { position: absolute; right: -120px; top: -80px; width: 520px; height: 520px; color: var(--text); opacity: .16; pointer-events: none; }
 .arabic { font-family: var(--arabic); }
 
@@ -246,3 +247,17 @@ figcaption { margin-top: 1rem; font-size: .875rem; color: var(--faint); max-widt
 .cal-pair { position: relative; padding-right: 12%; }
 .cal-pair .cal-phone { position: absolute; right: 0; bottom: 2.5rem; width: 26%; min-width: 120px; border-radius: 18px; border: 6px solid #111; }
 @media (max-width: 640px) { .cal-pair { padding-right: 0; } .cal-pair .cal-phone { position: static; width: 55%; margin: -2rem 0 0 auto; } }
+
+/* Continuum: at a glance, process, lessons */
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.glance > div { background: var(--surface); border-radius: 16px; padding: 1.5rem; }
+.glance h2 { font: 500 .8125rem var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin: 0 0 .75rem; }
+.glance p { margin: 0; color: var(--text); }
+.process { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: .75rem; }
+.process li { counter-increment: step; display: grid; grid-template-columns: 2.5rem 1fr; column-gap: 1rem; align-items: baseline; padding: .875rem 1rem; border: 1px solid var(--line); border-radius: 12px; }
+.process li::before { content: counter(step, decimal-leading-zero); grid-row: span 2; font: 700 1.125rem var(--display); color: var(--accent); }
+.process b { font: 600 1.0625rem var(--display); color: var(--text); }
+.process span { color: var(--muted); font-size: .9375rem; }
+.lessons ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.lessons li { border-top: 2px solid var(--accent); padding-top: 1rem; color: var(--muted); }
+.lessons b { display: block; color: var(--text); font: 600 1.125rem/1.3 var(--display); margin-bottom: .375rem; }
