@@ -300,3 +300,5 @@ figcaption { margin-top: 1rem; font-size: .875rem; color: var(--faint); max-widt
 .t-card.light { background: #F4F1EA; color: #1C2230; }
 .t-arrow { font-size: 1.75rem; color: var(--accent); padding-bottom: 2.25rem; }
 @media (max-width: 640px) { .compare, .translate { grid-template-columns: 1fr; } .t-arrow { transform: rotate(90deg); justify-self: center; padding: 0; } }
+.band-narrow img { max-width: 760px; margin-inline: auto; }
+.band figcaption { margin-top: 1rem; }
