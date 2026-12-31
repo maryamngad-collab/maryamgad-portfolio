@@ -261,3 +261,42 @@ figcaption { margin-top: 1rem; font-size: .875rem; color: var(--faint); max-widt
 .lessons ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
 .lessons li { border-top: 2px solid var(--accent); padding-top: 1rem; color: var(--muted); }
 .lessons b { display: block; color: var(--text); font: 600 1.125rem/1.3 var(--display); margin-bottom: .375rem; }
+
+/* Case-study redraws */
+.rounds { list-style: none; margin: 0; padding: 0; display: grid; gap: .625rem; justify-items: center; }
+.rounds li { width: var(--w, 100%); padding: .75rem 1rem; border-radius: 999px; background: var(--surface); text-align: center; }
+.rounds li:nth-child(odd) { background: #24564F; }
+.rounds .rounds-end { width: auto; background: var(--accent); color: #1C2230; }
+.rounds b { font: 600 1rem var(--display); }
+.mock-card { background: #F4F1EA; color: #1C2230; border-radius: 16px; padding: 1.5rem; box-shadow: 0 24px 50px rgba(0,0,0,.35); }
+.mock-title { font: 600 1.125rem var(--display); margin: 0 0 1rem; color: #1C2230 !important; }
+.meter { display: grid; grid-template-columns: 5rem 1fr 3rem; align-items: center; gap: .75rem; margin-bottom: .75rem; }
+.meter span { color: #4B5262; font-size: .9375rem; }
+.meter i { height: 10px; border-radius: 99px; background: linear-gradient(90deg, #2E8B7A var(--v), #E3DED3 var(--v)); }
+.meter.warn i { background: linear-gradient(90deg, #C8553D var(--v), #E3DED3 var(--v)); }
+.meter b { text-align: right; font-size: .9375rem; }
+.mock-note { margin: 1rem 0 0 !important; color: #4B5262 !important; font-size: .9375rem; }
+.mock-note u { color: #A8402B; margin-left: .5rem; }
+.phone-mock { width: min(260px, 70%); margin: 0 auto; background: #F4F1EA; color: #1C2230; border-radius: 32px; padding: 2rem 1.25rem 3rem; box-shadow: 0 24px 50px rgba(0,0,0,.35); display: flex; flex-direction: column; gap: .875rem; }
+.pm-time { font: 800 2.5rem var(--display); text-align: center; margin: .5rem 0 !important; color: #1C2230 !important; }
+.pm-btn { background: #1F6F62; color: #fff; text-align: center; border-radius: 999px; padding: .875rem; font-weight: 500; }
+.pm-row { display: flex; justify-content: space-between; border-top: 1px solid #DDD6C8; padding-top: .75rem; font-size: .9375rem; }
+.pm-row span { color: #4B5262; }
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.compare-col { background: var(--surface); border-radius: 16px; padding: 1.25rem; display: flex; flex-direction: column; gap: .5rem; }
+.compare-col.after { background: #F4F1EA; color: #1C2230; }
+.compare-label { font: 500 .8125rem var(--body); letter-spacing: .1em; text-transform: uppercase; margin: 0 0 .25rem !important; color: var(--accent) !important; }
+.compare-col.after .compare-label { color: #A8402B !important; }
+.field { height: 18px; border-radius: 6px; background: rgba(234,219,192,.18); }
+.field.short { width: 60%; }
+.field.big { height: auto; padding: .75rem; background: #fff; border: 2px solid #1F6F62; color: #4B5262; font-size: .9375rem; }
+.estimate { background: #1F6F62; color: #fff; border-radius: 10px; padding: .875rem; display: grid; gap: .25rem; font-size: .875rem; }
+.estimate b { font: 800 1.5rem var(--display); }
+.compare-note { margin: auto 0 0 !important; font-size: .875rem; color: var(--muted); }
+.compare-col.after .compare-note { color: #4B5262 !important; }
+.translate { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 1rem; }
+.t-label { font: 500 .8125rem var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--faint) !important; margin: 0 0 .5rem !important; }
+.t-card { min-height: 7rem; display: grid; place-items: center; text-align: center; padding: 1rem; border-radius: 14px; background: var(--surface); font-family: var(--display); }
+.t-card.light { background: #F4F1EA; color: #1C2230; }
+.t-arrow { font-size: 1.75rem; color: var(--accent); padding-bottom: 2.25rem; }
+@media (max-width: 640px) { .compare, .translate { grid-template-columns: 1fr; } .t-arrow { transform: rotate(90deg); justify-self: center; padding: 0; } }

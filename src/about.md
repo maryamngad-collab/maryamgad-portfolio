@@ -11,7 +11,7 @@ permalink: /about/
 
 I'm a product designer based in Reading, UK, with 10+ years across product design, UX and CX research, design strategy and venture validation.
 
-Most of my recent work has been building and validating new ventures: talking to customers early, understanding the business need, and prototyping fast so teams can test ideas before they invest in them.
+My favourite part of the work is fast prototyping: to test ideas with real users, and to find a product's look and feel. Research and venture validation feed into that. Lately I've been helping teams build and validate new ventures, talking to customers early so ideas are tested before anyone invests in them.
 
 ## What I bring
 
