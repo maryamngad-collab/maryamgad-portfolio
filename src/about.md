@@ -15,7 +15,7 @@ My favourite part of the work is fast prototyping: to test ideas with real users
 
 ## What I bring
 
-- **Cross-cultural research.** I've researched with people in the UAE, Finland, wider Europe, the US and Japan.
+- **Cross-cultural research.** I've researched with people in the UAE, Finland, wider Europe and the US, and designed for the Japanese market.
 - **Arabic and Middle East fluency.** I'm a native Arabic speaker with Middle East cultural fluency.
 - **From zero to one.** I've been the first designer on new platforms, setting up their structure, design language and design system.
 

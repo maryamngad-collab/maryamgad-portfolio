@@ -11,9 +11,13 @@
   "researchIn": [
     "UAE",
     "Finland",
-    "Europe",
-    "US",
-    "Japan"
+    "wider Europe",
+    "the US"
   ],
-  "framer": "https://maryamgadportfolio.framer.website/"
+  "framer": "https://maryamgadportfolio.framer.website/",
+  "categories": [
+    "Product design",
+    "Research",
+    "Venture validation"
+  ]
 }

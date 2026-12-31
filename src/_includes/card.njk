@@ -1,0 +1,11 @@
+<li class="card" data-cats="{{ item.data.categories | join('|') }}">
+  <a href="{{ item.url }}">
+    <div class="card-img"><img src="{{ item.data.cover }}" alt="" width="{{ item.data.coverW }}" height="{{ item.data.coverH }}" loading="lazy"></div>
+    <div class="card-body">
+      <ul class="tags" aria-label="Type of work">{% for c in item.data.categories %}<li>{{ c }}</li>{% endfor %}</ul>
+      <h3>{{ item.data.title }}</h3>
+      <p>{{ item.data.oneliner }}</p>
+      <p class="card-role">{{ item.data.role }} · {{ item.data.when | replace("At Mach49 (I was there 2022 to 2024)", "Mach49") }}</p>
+    </div>
+  </a>
+</li>

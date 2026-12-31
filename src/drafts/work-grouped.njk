@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Draft B, work grouped by type
+eleventyExcludeFromCollections: true
+---
+<section class="wrap work" style="margin-top:3rem">
+  <p class="draft-note">Draft B: the same cards, grouped by type of work instead of filtered. A project can appear in more than one group.</p>
+  {% set blurbs = {"Product design": "Platforms and products I designed, from structure to high fidelity.", "Research": "Research with customers and expert users that shaped what got built.", "Venture validation": "Testing whether new ventures are worth building, with real customers."} %}
+  {% for c in site.categories %}
+  <div class="group" style="margin-top:3rem">
+    <h3 class="group-title">{{ c }}</h3>
+    <p>{{ blurbs[c] }}</p>
+    <ul class="cards">
+      {% for item in collections.work %}{% if c in item.data.categories %}{% include "card.njk" %}{% endif %}{% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>

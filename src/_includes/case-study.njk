@@ -1,19 +1,24 @@
 ---
 layout: base.njk
 ---
+{% from "icon.njk" import icon %}
 <article class="wrap case">
   <p class="eyebrow"><a href="/#work">← All work</a></p>
-  <header class="case-head">
-    <p class="kicker">{{ kicker }}</p>
-    <h1>{{ title }}</h1>
-    <p class="lede">{{ summary }}</p>
-    <dl class="facts">
-      {% if role %}<div><dt>My role</dt><dd>{{ role }}</dd></div>{% endif %}
-      {% if when %}<div><dt>When</dt><dd>{{ when }}</dd></div>{% endif %}
-      {% if context %}<div><dt>Context</dt><dd>{{ context }}</dd></div>{% endif %}
-      {% if skills %}<div><dt>Skills</dt><dd>{{ skills | join(", ") }}</dd></div>{% endif %}
-    </dl>
+  <header class="case-hero">
+    <div class="case-hero-text">
+      <p class="kicker">{{ kicker }}</p>
+      <h1>{{ title }}</h1>
+      <p class="lede">{{ summary }}</p>
+      {% if categories %}<ul class="tags" aria-label="Type of work">{% for c in categories %}<li>{{ c }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+    {% if cover %}<figure class="case-hero-visual"><img class="shot" src="{{ cover }}" alt="{{ coverAlt }}" width="{{ coverW }}" height="{{ coverH }}"></figure>{% endif %}
   </header>
+  <dl class="facts">
+    {% if role %}<div>{{ icon("role") | safe }}<dt>My role</dt><dd>{{ role }}</dd></div>{% endif %}
+    {% if when %}<div>{{ icon("when") | safe }}<dt>When</dt><dd>{{ when }}</dd></div>{% endif %}
+    {% if context %}<div>{{ icon("context") | safe }}<dt>Context</dt><dd>{{ context }}</dd></div>{% endif %}
+    {% if skills %}<div>{{ icon("skills") | safe }}<dt>Skills</dt><dd>{{ skills | join(", ") }}</dd></div>{% endif %}
+  </dl>
   {% if draft %}<p class="draft-note">Draft: this case study is still being written.</p>{% endif %}
   {% if visual %}<div class="visual-story">{{ content | safe }}</div>{% else %}<div class="prose">
     {{ content | safe }}

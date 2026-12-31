@@ -9,17 +9,20 @@ context: B2B SaaS hosting industry modules, starting with pharmacovigilance (dru
 skills: [User research, Information architecture, Data visualisation, Interaction and visual design, Design systems, Prototyping]
 order: 1
 visual: true
+oneliner: A data-heavy platform for pharma safety teams, and its design system.
+categories: [Product design, Research]
+cover: /assets/continuum/dashboard.webp
+coverAlt: Continuum's PV Lite dashboard with user counts and a performance chart
+coverW: 1440
+coverH: 900
 draft: false
 ---
-<figure class="band band-light band-cover">
-  <img src="/assets/continuum/cover.webp" alt="Continuum on desktop, laptop and phone: the workspace dashboard, the sign-up screen and the welcome page" width="3159" height="2235">
-  <figcaption>The platform across devices. Client names replaced. Screens further down were rebuilt in Figma in 2026 from the originals, with made-up data.</figcaption>
-</figure>
+{% from "icon.njk" import icon %}
 
 <section class="glance" aria-label="At a glance">
-  <div><h2>Who it was for</h2><p>Pharmacists and pharma company staff who report adverse drug events, organise them and submit them to the regulator: QPPVs, assessors, medical reps and admins, each needing different data.</p></div>
-  <div><h2>What I owned</h2><p>Research, information architecture, interaction and visual design, the design system and clickable prototypes, through to developer handover. I stayed on after launch to keep improving it.</p></div>
-  <div><h2>Who I worked with</h2><p>The owners, business analysts, pharmacovigilance experts and the front-end developers.</p></div>
+  <div><h2>{{ icon("users") | safe }}Who it was for</h2><p>Pharmacists and pharma company staff who report adverse drug events, organise them and submit them to the regulator: QPPVs, assessors, medical reps and admins, each needing different data.</p></div>
+  <div><h2>{{ icon("owned") | safe }}What I owned</h2><p>Research, information architecture, interaction and visual design, the design system and clickable prototypes, through to developer handover. I stayed on after launch to keep improving it.</p></div>
+  <div><h2>{{ icon("team") | safe }}Who I worked with</h2><p>The owners, business analysts, pharmacovigilance experts and the front-end developers.</p></div>
 </section>
 
 <section class="split">
@@ -85,8 +88,7 @@ draft: false
 
 <section class="levels">
   <h2>Analytics at three levels</h2>
-  <p class="levels-intro">I led the first release and co-designed the second. Each level answers a different question. Below: the module level as built, then all three levels in outline.</p>
-  <img class="shot shot-wide" src="/assets/continuum/dashboard.webp" alt="PV Lite module dashboard with user counts and a products performance chart over time" width="1440" height="900">
+  <p class="levels-intro">I led the first release and co-designed the second. Each level answers a different question. The module level as built is at the top of this page. Here are all three levels in outline.</p>
   <div class="level-grid">
     <figure>
       <div class="mini" aria-hidden="true"><div class="mini-row"><div class="dashlet"><p>Workspaces</p><strong>4</strong></div><div class="dashlet"><p>Users</p><strong>62</strong></div></div><div class="dashlet"><p>Activity</p><div class="bars"><i style="height:50%"></i><i style="height:65%"></i><i style="height:45%"></i><i style="height:80%"></i><i style="height:70%"></i><i style="height:90%"></i></div></div></div>
